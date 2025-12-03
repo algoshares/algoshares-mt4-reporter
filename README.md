@@ -1,0 +1,3 @@
+- Edit the API_HOST to the backend, including portnumber
+- Compile in MetaTrader 4
+- Setup the variables as amount of history to actively push and if it's a normal or cent-account
